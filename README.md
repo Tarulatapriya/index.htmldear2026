@@ -22,27 +22,7 @@ HTML, CSS and vanilla JavaScript in a single index.html. Fonts come from Google 
 
 Run it locally
 
-Download the repository and open index.html in a browser.
 
-Deploy on Vercel
-Import this repository at vercel.com/new.
-Choose Other as the framework preset.
-Leave the build settings empty and deploy.
-Privacy
-
-Photos, notes, wishes and letters typed into the site are saved in your browser’s local storage. The site does not upload them. They are not password-protected or backed up, and clearing browser data removes them.
-
-Anything written directly into index.html, including the profile photo, is visible to anyone who can open the site or the code.
-
-Updating content
-
-Edit index.html:
-
-M holds the monthly chapters.
-A holds projects, research and memories.
-V holds the page sections.
-PR holds the pull request numbers. Their merged or open status is as of 31 December 2026 and does not update automatically.
-Find me
 GitHub
 LinkedIn
 LeetCode
